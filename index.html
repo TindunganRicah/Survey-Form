@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+      <h1 id="title">CITCS Survey Form</h1>
+      <p id="description">Thank you for answering this survey</p>
+    <form id="survey-form">
+      <div class="input-element">
+        <label id="name-label">Name:
+          <input required placeholder="Enter your name" id="name" type="text"/>
+        </label>
+      </div>
+      <div class="input-element">
+        <label id="email-label">Email:
+          <input required placeholder="Enter your email" id="email" type="email"/>
+        </label>
+      </div>
+      <div class="input-element">
+        <label id="number-label">Age (Optional):
+          <input placeholder="Age" id="number" type="number" min="17" max="100" />
+        </label>
+      </div>
+      <div class="input-element">
+        <label>
+          What is your course?
+        </label>
+
+      <select id="dropdown">
+        <option>Select one</option>
+        <option>Information Technology</option>
+        <option>Computer Science</option>
+        <option>Data Analytics</option>
+        <option>Computer Technology</option>
+      </select>
+      </div>
+
+      <div class="input-element">
+        <label>Would you recommend your course?</label>
+      </div>
+      <div>
+        <input value="option1" type="radio" name="reco">
+        <label>Definitely</label>
+      </div>
+      <div>
+        <input value="option2" type="radio" name="reco">
+        <label>Maybe</label>
+      </div>
+      <div>
+        <input value="option3" type="radio" name="reco">
+        <label>Not sure</label>
+      </div>
+      <div>
+        <input value="option4" type="radio" name="reco">
+        <label>Never</label>
+      </div>
+
+      <div class="input-element">
+      <label>What year are you now?</label>
+      </div>
+      <div>
+        <input value="1st" type="checkbox" name="name">
+        <label>1st year</label>
+      </div>
+      <div>
+        <input value="2nd" type="checkbox" name="name">
+        <label>2nd year</label>
+      </div>
+      <div>
+        <input value="3rd" type="checkbox" name="name">
+        <label>3rd year</label>
+      </div>
+
+      <div class="input-element">
+        <label>Any suggestions? </label>
+        <textarea placeholder="Type here..."></textarea>
+      </div>
+      <button id="submit">Submit</button>
+
+      <script src="script.js"></script>
+    </form>
+  </body>
